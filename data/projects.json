@@ -1,0 +1,142 @@
+{
+  "_how_to_edit": "Each item below becomes a card on academic.html, in this order. Put files in files/projects/ and thumbnails in images/projects/, then run: python build.py. Optional fields: live (website link), file (PDF/image to open), video (an .mp4 that plays on the card), image (thumbnail). Cards with \"placeholder\": true only show on your own computer.",
+  "projects": [
+    {
+      "title": "VitalPass — Capstone Project",
+      "type": "Group",
+      "course": "ISPROJ2 · Capstone",
+      "year": "2026",
+      "description": "A web-based Annual Physical Examination (APE) and Electronic Health Record management system. APEs are required by law (RA 11058) but often skipped because of paper forms, long queues and misplaced documents. VitalPass replaces that paper-driven, multi-station clinic workflow with one platform and role-based portals for patients, clinic staff and administrators — covering onboarding, routing between stations, results, certificates and feedback. In user acceptance testing with 21 participants, it scored 81.0 on the System Usability Scale.",
+      "tags": [
+        "Web App",
+        "Health Records",
+        "UAT",
+        "Capstone"
+      ],
+      "live": "https://vitalpassph.xyz",
+      "file": "files/projects/VitalPass_Capstone_PnD.pdf",
+      "file_label": "View P&D deck",
+      "image": "images/projects/vitalpass.jpg"
+    },
+    {
+      "title": "Predicting Consumer-Perceived Coffee Taste Using Machine Learning",
+      "type": "Group",
+      "course": "Research Poster",
+      "year": "",
+      "description": "Can ten measurements a café takes in under a minute (temperature, pH, acidity, dissolved solids, extraction, dose, grind and more) predict whether a customer tastes a coffee as sour, bitter, sweet, fruity or citrusy? Using UC Davis Coffee Center data — 3,186 tastings from 118 consumers across 27 brewing conditions — we trained logistic regression, random forest and gradient boosting models, split by brew to avoid leakage. Sour (ROC-AUC 0.65) and bitter (0.60) beat chance, and SHAP showed that brew strength and extraction matter more than temperature.",
+      "tags": [
+        "Machine Learning",
+        "Python",
+        "SHAP",
+        "Data Science"
+      ],
+      "file": "files/projects/Coffee_Taste_ML_Poster.jpg",
+      "file_label": "View full poster",
+      "image": "images/projects/coffee-taste-ml-poster.jpg"
+    },
+    {
+      "title": "Manila Voting Weather — 2025 Midterm Elections Dashboard",
+      "type": "Group",
+      "course": "DATAVIS",
+      "year": "2025",
+      "description": "An interactive data visualization case study of Manila's May 2025 elections. We analyzed barangay-level returns from all 895 barangays to explain Isko Moreno's mayoral landslide, Bam Aquino's senate lead, and why pre-election surveys missed both. Includes a dashboard with hand-coded SVG charts (each with a table view), a research paper and a Power BI report.",
+      "tags": [
+        "Data Visualization",
+        "Dashboard",
+        "Power BI",
+        "Election Data"
+      ],
+      "live": "https://manila-voting-weather.vercel.app/dashboard",
+      "live_label": "Open the dashboard",
+      "image": "images/projects/manila-voting-weather.jpg"
+    },
+    {
+      "title": "Data Mining on Netflix Content",
+      "type": "Group",
+      "course": "DATAMIN",
+      "year": "",
+      "description": "A data mining project analyzing trends and patterns in Netflix movies and TV shows. Watch our final project presentation below.",
+      "tags": [
+        "Data Mining",
+        "Data Analysis",
+        "Video Presentation"
+      ],
+      "video": "files/projects/DATAMIN_Group2_Final_Project.mp4"
+    },
+    {
+      "title": "MedInfo — Medicine Information & Safety Guide",
+      "type": "Group",
+      "course": "MOBDEVT",
+      "year": "2025",
+      "description": "An Android app that lets anyone search a medicine by brand or generic name and get verified information in real time from the U.S. FDA's openFDA API: purpose, side effects, warnings, dosage, recalls and reported adverse events. Built in Kotlin with Jetpack Compose, Retrofit and an MVVM architecture.",
+      "tags": [
+        "Kotlin",
+        "Jetpack Compose",
+        "REST API",
+        "Android"
+      ],
+      "file": "files/projects/MedInfo.pdf",
+      "file_label": "View presentation",
+      "image": "images/projects/medinfo.jpg"
+    },
+    {
+      "title": "STar — STar-STudded Concert Management System",
+      "type": "Group",
+      "course": "Information Management",
+      "year": "2025",
+      "description": "A database-driven system that centralizes concert management — schedules, artists, staff, equipment and venues — for a website and mobile app. We designed the database diagram and normalized tables, wrote the SQL queries (insert, update, delete and retrieval) with their result sets, and created sample UI wireframes.",
+      "tags": [
+        "SQL",
+        "Database Design",
+        "Normalization",
+        "Wireframes"
+      ],
+      "file": "files/projects/STar_Concert_Management_System.pdf",
+      "file_label": "View documentation",
+      "image": "images/projects/star.jpg"
+    },
+    {
+      "title": "fanTASKtic — Task Management App",
+      "type": "Group",
+      "course": "ISPRMGT",
+      "year": "",
+      "description": "Requirements and wireframes for a task management app that improves team productivity and project visibility. We gathered and prioritized requirements, classified them as functional and non-functional, and designed and justified the dashboard wireframes.",
+      "tags": [
+        "Requirements",
+        "Wireframing",
+        "Project Management"
+      ],
+      "file": "files/projects/fanTASKtic.pdf",
+      "file_label": "View presentation",
+      "image": "images/projects/fantasktic.jpg"
+    },
+    {
+      "title": "BeParking — DLS-CSB Online Student Parking System",
+      "type": "Group",
+      "course": "ISPRMGT",
+      "year": "2025",
+      "description": "Our Information Systems Project Management final project: planning an online parking system for Benilde students. Watch our final presentation below.",
+      "tags": [
+        "Project Management",
+        "System Planning",
+        "Video Presentation"
+      ],
+      "video": "files/projects/BeParking_Finals.mp4"
+    },
+    {
+      "title": "OWASP Juice Shop — Functional Test Automation",
+      "type": "Group",
+      "course": "SOFTEST",
+      "year": "2026",
+      "description": "Our Software Testing final project: automated functional tests for OWASP Juice Shop, a deliberately vulnerable web shop used for testing practice. Watch our final presentation on Google Drive.",
+      "tags": [
+        "Software Testing",
+        "Test Automation",
+        "Video Presentation"
+      ],
+      "live": "https://drive.google.com/file/d/1kCTRxJgBJx_fpAVFPWTWZLgb3fpxBXYY/view?usp=sharing",
+      "live_label": "Watch the video",
+      "image": "images/projects/softest-juice-shop.jpg"
+    }
+  ]
+}

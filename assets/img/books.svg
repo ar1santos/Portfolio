@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 92">
+  <!-- a cozy stack of books with a little plant on top -->
+  <g stroke="#3b2f28" stroke-width="2.2" stroke-linejoin="round">
+    <!-- plant -->
+    <path d="M50 24 C44 14 36 13 32 15 C36 21 43 24 50 24Z" fill="#8c9c6e"/>
+    <path d="M50 24 C56 12 65 10 69 12 C65 20 58 24 50 24Z" fill="#a3b283"/>
+    <path d="M50 24 C49 14 51 7 55 4 C57 11 54 19 50 24Z" fill="#8c9c6e"/>
+    <path d="M40 24 h20 l-3 13 h-14 z" fill="#c87f72"/>
+    <!-- top book -->
+    <rect x="22" y="37" width="58" height="14" rx="2.5" fill="#d8a23e"/>
+    <rect x="72" y="39.5" width="6" height="9" fill="#fff6e2" stroke-width="1.4"/>
+    <!-- middle book -->
+    <rect x="12" y="51" width="72" height="16" rx="2.5" fill="#7d5a8c"/>
+    <rect x="14" y="53.5" width="6" height="11" fill="#fff6e2" stroke-width="1.4"/>
+    <path d="M30 51v16M70 51v16" stroke="#d8a23e" stroke-width="2.4"/>
+    <!-- bottom book -->
+    <rect x="6" y="67" width="86" height="18" rx="2.5" fill="#4f7c7a"/>
+    <rect x="83" y="69.5" width="7" height="13" fill="#fff6e2" stroke-width="1.4"/>
+    <rect x="30" y="71" width="34" height="10" rx="1.5" fill="#fffaf0" stroke-width="1.4"/>
+  </g>
+</svg>

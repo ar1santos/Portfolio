@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build portfolio",
+      "type": "shell",
+      "command": "python build.py",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Preview portfolio",
+      "type": "shell",
+      "command": "python serve.py",
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}

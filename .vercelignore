@@ -1,0 +1,8 @@
+# Files that stay on your computer / GitHub but are NOT put on the live website
+*.py
+.vscode
+docs
+README.md
+data/github_cache.json
+**/README.txt
+.claude
